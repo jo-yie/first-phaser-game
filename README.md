@@ -4,5 +4,5 @@
 ![Gameplay](thumbnails/Game.png)
 ![Game Over](thumbnails/GameOver.png)
 
-### Run Locally
-python3 -m http.server 8080
+### How to Run Locally:
+`python3 -m http.server 8080`
